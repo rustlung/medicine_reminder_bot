@@ -1,0 +1,6 @@
+# Скопируйте этот файл как .env и укажите ваш токен бота
+
+# Telegram Bot Token
+# Получите токен у @BotFather в Telegram
+BOT_TOKEN=your_bot_token_here
+
