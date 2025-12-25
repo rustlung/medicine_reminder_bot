@@ -25,14 +25,18 @@ def get_cancel_keyboard() -> ReplyKeyboardMarkup:
 def get_timezone_keyboard() -> InlineKeyboardMarkup:
     """Inline клавиатура для выбора часового пояса."""
     timezones = [
+        ("🇷🇺 Калининград (UTC+2)", "Europe/Kaliningrad"),
         ("🇷🇺 Москва (UTC+3)", "Europe/Moscow"),
+        ("🇷🇺 Самара (UTC+4)", "Europe/Samara"),
         ("🇷🇺 Екатеринбург (UTC+5)", "Asia/Yekaterinburg"),
+        ("🇷🇺 Уфа (UTC+6)", "Asia/Ufa"),
         ("🇷🇺 Новосибирск (UTC+7)", "Asia/Novosibirsk"),
+        ("🇷🇺 Хабаровск (UTC+8)", "Asia/Khabarovsk"),
+        ("🇷🇺 Якутск (UTC+9)", "Asia/Yakutsk"),
         ("🇷🇺 Владивосток (UTC+10)", "Asia/Vladivostok"),
-        ("🇰🇿 Алматы (UTC+6)", "Asia/Almaty"),
-        ("🇺🇦 Киев (UTC+2)", "Europe/Kiev"),
-        ("🇧🇾 Минск (UTC+3)", "Europe/Minsk"),
-        ("🌍 UTC", "UTC"),
+        ("🇷🇺 Сахалин (UTC+11)", "Asia/Sakhalin"),
+        ("🇷🇺 Камчатка (UTC+12)", "Asia/Kamchatka"),
+        ("🌍 UTC", "UTC")
     ]
     
     keyboard = []
